@@ -47,10 +47,10 @@ enum APIError: LocalizedError {
 
 private func check(_ response: URLResponse, _ data: Data?) throws {
     guard let http = response as? HTTPURLResponse else {
-        throw APIError.message("网络没有响应")
+        throw APIError.message("缃戠粶娌℃湁鍝嶅簲")
     }
     guard (200..<300).contains(http.statusCode) else {
-        var text = "请求失败（HTTP \(http.statusCode)）"
+        var text = "璇锋眰澶辫触锛圚TTP \(http.statusCode)锛?
         if let data = data, let body = try? JSONDecoder().decode(ErrorBody.self, from: data) {
             if let message = body.message, !message.isEmpty { text = message }
             else if let error = body.error, !error.isEmpty { text = error }
@@ -94,7 +94,7 @@ final class APIClient {
     }
 
     func files() async throws -> [RemoteFile] {
-        guard let url = endpoint("api/files") else { throw APIError.message("地址不正确") }
+        guard let url = endpoint("api/files") else { throw APIError.message("鍦板潃涓嶆纭?) }
         var request = URLRequest(url: url)
         request.timeoutInterval = 12
         let (data, response) = try await URLSession.shared.data(for: request)
@@ -116,8 +116,9 @@ final class APIClient {
             URLQueryItem(name: "token", value: token),
         ]
         guard let url = components?.url else {
-            throw APIError.message("地址不正确")
-        }        var request = URLRequest(url: url)
+            throw APIError.message("鍦板潃涓嶆纭?)
+        }
+        var request = URLRequest(url: url)
         request.timeoutInterval = 120
         let (temp, response) = try await URLSession.shared.download(for: request)
         try check(response, nil)
