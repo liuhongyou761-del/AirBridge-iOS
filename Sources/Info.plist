@@ -5,7 +5,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>zh_CN</string>
 	<key>CFBundleDisplayName</key>
-	<string>隔空桥</string>
+	<string>&#38548;&#31354;&#26725;</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -28,7 +28,7 @@
 		<true/>
 	</dict>
 	<key>NSPhotoLibraryAddUsageDescription</key>
-	<string>把电脑投送过来的视频和照片保存到系统相册。</string>
+	<string>&#25226;&#30005;&#33041;&#25237;&#36865;&#36807;&#26469;&#30340;&#35270;&#39057;&#21644;&#29031;&#29255;&#20445;&#23384;&#21040;&#31995;&#32479;&#30456;&#20876;&#12290;</string>
 	<key>UILaunchScreen</key>
 	<dict/>
 	<key>UIRequiredDeviceCapabilities</key>
